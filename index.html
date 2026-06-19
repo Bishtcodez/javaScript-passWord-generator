@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Pasword Generator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generate a Random Password</h1>
+    <h2>Select the required option:</h2>
+    <form id="passwordForm">
+        <div id="range-container">
+        <label for="passwordLength">Select length of Password:</label><br>
+        <input 
+        type="range" 
+        min="8" 
+        max="20" 
+        id="length"
+        value="8" 
+        step="1"
+        oninput="lengthOutput.value = this.value"
+        ><br>
+        <output id="lengthOutput">8</output>
+    </div>
+    <br>
+    <div class="charset-container">
+        <div class="char-set">
+        <input type="checkbox" id="lowercase" checked>
+        <label for="lowercase">Includes Lower Case</label>
+        <input type="checkbox" id="uppercase" checked>
+        <label for="uppercase">Includes Upper Case</label>
+        </div>
+        <div class="char-set">
+            <input type="checkbox" id="numbers" checked>
+            <label for="numbers">Includes Numbers</label>
+            <input type="checkbox" id="symbols" checked>
+            <label for="symbols">Includes Symbols</label>
+        </div>
+    </div>
+    <br><br>
+    <button type="button" id="generateBtn">Generate Password</button>
+    </form>
+    <div><h1 id="generatedPassword"></h1></div><br>
+    <button type="button" id="copyBtn" style="display: none;">📋 Copy Password</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

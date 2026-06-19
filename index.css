@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+body {
+  background-color: #f4f4f9; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+}
+
+.container {
+  width: 100%;
+  max-width: 450px; 
+  background-color: #ffffff; 
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); /* Soft shadow depth ke liye */
+  text-align: center;
+}
+h1, h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+.charset-container{
+  display: flex;
+  text-align: left;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.char-set {
+  margin: 10px 0;
+  display: flex;
+  text-align: center;
+  flex-direction: row;
+  justify-content: space-evenly; 
+  color: #555;
+}
+
+#range-container {
+  margin: 20px 0;
+}
+
+#generateBtn {
+  width: 100%; 
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  color: aliceblue;
+  font-weight: bold;
+  background-color: #e63946; /* Vibrant red */
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 15px;
+}
+
+#generateBtn:hover {
+  background-color: #cb2d3a; /* Darker red on hover */
+}
+
+#copyBtn {
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: aliceblue;
+  background-color: #2a9d8f; 
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+#copyBtn:hover {
+  background-color: #218377;
+}
+
+#generatedPassword {
+  margin-top: 20px;
+  word-break: break-all; 
+  color: #2b2d42;
+  font-family: monospace; 
+  min-height: 40px;
+}
+#generatedPassword {
+  display: inline;
+  margin-top: 15px;
+  background-color: whitesmoke;
+  border-radius: 15px;
+}
